@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Meu painel 2027 · Saindo do Loop</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Um painel gratuito para cuidar do seu 2027: check-in do dia, foco de 25 minutos, hábitos, metas e uma gaveta para as suas ideias. Sem cadastro.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://loop.kitempreendedora.online/painel/">
+<meta property="og:title" content="Meu painel 2027"><meta property="og:description" content="Uma ideia de cada vez. Painel gratuito, sem cadastro.">
+<meta property="og:image" content="https://loop.kitempreendedora.online/painel/capa.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png"><meta name="apple-mobile-web-app-title" content="Painel 2027"><meta name="theme-color" content="#f7f0e3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Karla:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f7f0e3;--card:#fdf9ef;--ink:#3a2b21;--soft:#6a5747;--line:#dfcfb5;--terra:#c05f3c;--deep:#9c4526;--sage:#6b8a5a;--leaf:#455a39;--ochre:#d9a441;--serif:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Karla,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(42px,9vw,68px);letter-spacing:-.02em}h2{font-size:clamp(34px,6vw,50px);letter-spacing:-.015em}h3{font-size:28px}
+.soft{color:var(--soft)}small{font-size:14px}
+textarea,button,input,select{font:inherit;color:inherit}
+textarea,input,select{min-height:44px;border:1px solid #bda98b;border-radius:10px;background:#fffdf7;padding:8px 12px;width:100%}
+button{min-height:44px;border:1px solid #bda98b;border-radius:22px;background:none;padding:8px 18px;cursor:pointer}
+button.on,button.main{background:var(--deep);border-color:var(--deep);color:#fff9ee}
+button.x{border:0;padding:0;width:44px;color:var(--soft);font-size:20px}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+input[type=checkbox]{appearance:none;flex:none;width:26px;height:26px;min-height:0;padding:0;border:1.5px solid var(--sage);border-radius:50%;background:#fffdf7;cursor:pointer}
+input[type=checkbox]:checked{background:var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="w" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="20" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.5 .22" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+<radialGradient id="gt"><stop offset=".5" stop-color="#d98a63"/><stop offset=".93" stop-color="#c56a43"/><stop offset="1" stop-color="#b5532f"/></radialGradient>
+<radialGradient id="gs"><stop offset=".5" stop-color="#b3c19c"/><stop offset=".93" stop-color="#93a87e"/><stop offset="1" stop-color="#768f63"/></radialGradient>
+<radialGradient id="go"><stop offset=".5" stop-color="#efcd84"/><stop offset=".93" stop-color="#e0b25a"/><stop offset="1" stop-color="#cb9636"/></radialGradient>
+<g id="cat"><path d="M-9 0c-3-12 0-20 6-23l-1-11 6 5h5l6-5-1 12c5 5 5 14 3 22z"/><path d="M13-2c12 2 14-8 9-15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g>
+<g id="plant" fill="none" stroke="#455a39" stroke-width="2.5" stroke-linecap="round"><path d="M0 0c0-16-1-28 1-44"/><path d="M0-12c-10-2-15-8-16-17 10 1 15 7 16 17zM0-20c10-2 14-9 15-18-9 2-14 8-15 18zM0-30c-8-2-12-8-12-15 8 1 12 7 12 15z" fill="#6b8a5a"/></g>
+</defs></svg>
+
+<style>
+header{position:relative;padding-top:clamp(24px,4vw,48px)}
+header .in{max-width:none;padding:0 max(5vw,16px,calc(50vw - 590px))}header p{font-size:18px;margin-top:8px}
+#art{display:block;width:100%;height:clamp(230px,40vh,380px);margin-top:8px}
+#save{font-size:14px;color:var(--soft)}
+</style>
+<header><div class="in"><h1 id="oi">Olá</h1><p id="data" class="soft">Meu painel 2027</p></div>
+<svg id="art" viewBox="0 0 1000 340" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Aquarela de uma prateleira com livros, plantas e um gato, e um círculo que se abre em flecha">
+<g filter="url(#w)"><circle cx="350" cy="150" r="128" fill="url(#gt)" opacity=".85"/><circle cx="660" cy="130" r="112" fill="url(#go)"/><circle cx="130" cy="230" r="130" fill="url(#gs)" opacity=".7"/><circle cx="890" cy="220" r="135" fill="url(#gs)" opacity=".75"/></g>
+<path d="M575 122a78 78 0 1 0 60-72q46-8 76 8" transform="translate(-300 28)" fill="none" stroke="#fdf6e8" stroke-width="11" stroke-linecap="round"/><path d="M398 66l26 22-32 14" fill="none" stroke="#fdf6e8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 296h1000v44H0z" fill="#e6cfa6"/><path d="M0 290h1000v14H0z" fill="#8a4a2c"/><path d="M0 304h1000v5H0z" fill="#5e301c" opacity=".5"/>
+<g><path d="M492 178h30v112h-30z" fill="#5f7850"/><path d="M524 160h36v130h-36z" fill="#fdf6e8"/><path d="M562 190h26v100h-26z" fill="#9c4526"/><path d="M590 172h32v118h-32z" fill="#d9a441"/><path d="M640 176l30-8 28 114-30 8z" fill="#7d97a8"/><path d="M532 184h20M532 194h20M598 196h16M500 200h14M500 270h14M570 208h10" stroke="#3a2b21" stroke-width="3" opacity=".55"/><path d="M516 160z"/></g>
+<path d="M424 290l-6-34h44l-6 34z" fill="#c05f3c"/><use href="#plant" transform="translate(440 258) scale(1.35)"/>
+<path d="M764 290l-8-44h56l-8 44z" fill="#fdf6e8"/><use href="#plant" transform="translate(784 248) scale(1.7)"/><use href="#plant" transform="translate(200 291) scale(1.9)"/>
+<g fill="#3a2b21" color="#3a2b21"><use href="#cat" transform="translate(376 291) scale(1.7)"/></g></svg></header>
+
+<style>
+#ola{background:#e3e6d3}#ola .g{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end}@media(max-width:760px){#ola .g{grid-template-columns:minmax(0,1fr)}}#ola[hidden]{display:none}#ola label{display:block;font-weight:500;margin-bottom:6px}
+</style>
+<section id="ola" class="band" hidden><div class="in g"><div><h2>Um 2027 com menos loop</h2><p style="margin-top:12px;max-width:52ch">Este é o seu cantinho para cuidar do dia, dos sonhos e das ideias, uma de cada vez. É gratuito e não pede cadastro. O que você escreve fica só neste aparelho.</p><p class="soft" style="margin-top:8px;max-width:52ch">No iPhone, toque antes em Compartilhar e em Adicionar à Tela de Início. Sem isso, o Safari pode apagar as anotações depois de alguns dias sem abrir.</p></div>
+<form id="nform"><label for="nome">Como você quer ser chamada?</label><div class="add" style="margin:0"><input id="nome" maxlength="40" autocomplete="given-name"><button class="main">Começar</button></div></form></div></section>
+
+<style>
+#dia{background:#f0dfc4}.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.nav{display:flex;align-items:center}.nav b{font-weight:600;min-width:118px;text-align:center}
+.three{display:grid;grid-template-columns:1.15fr .9fr 1.1fr;gap:18px}@media(max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--card);border-radius:22px;padding:22px}
+.box h3{margin-bottom:14px}.q{margin:16px 0 6px;font-weight:500;display:flex;justify-content:space-between;gap:8px}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.five button{padding:0}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:6px 14px}
+.step{display:flex;align-items:center;gap:8px}.step button{width:44px;padding:0;font-size:20px}.step output{font:400 28px var(--serif);min-width:92px;text-align:center}
+#tempo{position:relative;width:200px;margin:6px auto 14px}#tempo svg{display:block;width:100%}#tempo b{position:absolute;inset:0;display:grid;place-items:center;font:400 50px var(--serif);font-variant-numeric:tabular-nums}
+.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.li{display:flex;align-items:center;gap:12px;min-height:50px;border-bottom:1px solid var(--line)}.li label{flex:1;display:flex;align-items:center;gap:12px;padding:8px 0;cursor:pointer}.li:last-child{border:0}
+</style>
+<section id="dia" class="band"><div class="in">
+<div class="top"><h2>Painel do dia</h2><div class="nav"><button class="x" id="prev" aria-label="Dia anterior">‹</button><b id="qual">Hoje</b><button class="x" id="next" aria-label="Dia seguinte">›</button></div></div>
+<div class="three">
+<div class="box"><h3>Check-in</h3>
+<div class="q" style="margin-top:0">Quanto dormi</div><div class="step"><button id="smenos" aria-label="Menos sono">−</button><output id="sono">–</output><button id="smais" aria-label="Mais sono">+</button></div>
+<div class="q">Minha energia</div><div class="five" id="energia" role="group" aria-label="Energia"></div><div class="ends"><span>baixinha</span><span>cheia</span></div>
+<div class="q">O ritmo do dia</div><div class="five" id="ritmo" role="group" aria-label="Ritmo"></div><div class="ends"><span>calmo</span><span>corrido</span></div>
+<div class="q">Hoje me sinto</div><div class="chips" id="sinto"></div>
+<label class="q" for="linha">Uma linha de diário</label><input id="linha" maxlength="400" placeholder="O que ficou de hoje?" autocomplete="off">
+</div>
+<div class="box"><h3>Foco de 25 minutos</h3>
+<label for="foco" class="soft">Uma coisa só</label><input id="foco" maxlength="120" placeholder="Em que vou focar?" autocomplete="off">
+<div id="tempo"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="url(#go)" opacity=".5" filter="url(#w)"/><circle cx="100" cy="100" r="92" fill="none" stroke="#dfcfb5" stroke-width="4"/><circle id="arco" cx="100" cy="100" r="92" fill="none" stroke="#b5532f" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 100 100)"/></svg><b id="rel">25:00</b></div>
+<div class="row"><button class="main" id="play">Começar</button><button id="zero">Zerar</button></div>
+<p id="sess" class="soft" style="text-align:center;margin-top:12px" aria-live="polite"></p>
+</div>
+<div class="box"><h3>Hábitos</h3><div id="hoje"></div><p class="soft" style="margin-top:10px"><small>Dia em branco não é falha. Edite a lista na aba Hábitos.</small></p></div>
+</div><p id="save" style="margin-top:14px" role="status"></p></div></section>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+nav div{display:grid;grid-template-columns:repeat(5,auto);justify-content:start;gap:4px}
+@media(max-width:600px){nav div{grid-template-columns:repeat(5,1fr)}}
+nav button{border:0;padding:8px 14px;font:600 21px var(--serif)}@media(max-width:600px){nav button{padding:8px 0;font-size:19px}}
+[role=tabpanel][hidden]{display:none}.lead{max-width:60ch;margin:10px 0 26px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}.cards article{grid-column:span 2;background:var(--card);border-radius:22px;overflow:hidden}.cards .big{grid-column:span 3}
+.cards svg{display:block;width:100%;height:auto}.cards div{padding:16px 20px 22px}.cards textarea{margin-top:10px;resize:vertical;display:block}.cards small{color:var(--deep);font-weight:600}
+@media(max-width:820px){.cards article,.cards .big{grid-column:span 3}}@media(max-width:560px){.cards article,.cards .big{grid-column:span 6}}
+</style>
+<nav><div role="tablist" aria-label="Seções"><button role="tab" id="t-visao" aria-controls="visao">Visão</button><button role="tab" id="t-ideias" aria-controls="ideias">Ideias</button><button role="tab" id="t-habitos" aria-controls="habitos">Hábitos</button><button role="tab" id="t-metas" aria-controls="metas">Metas</button><button role="tab" id="t-ano" aria-controls="ano">2027</button></div></nav>
+
+<section id="visao" role="tabpanel" aria-labelledby="t-visao" class="band"><div class="in"><h2>O ano que eu quero</h2><p class="lead">Imagine uma terça-feira comum de 2027. Escreva nos cartões como ela é, com as suas palavras.</p>
+<div class="cards">
+<article class=big><svg viewBox="0 0 400 200" aria-hidden="true"><g filter="url(#w)"><circle cx="120" cy="120" r="88" fill="url(#gs)"/><circle cx="285" cy="90" r="70" fill="url(#gt)" opacity=".8"/></g><path d="M150 100h100v72H150z" fill="#fffaf0"/><path d="M138 104l62-44 62 44z" fill="#93401f"/><path d="M188 132h24v40h-24z" fill="#5f7850"/><path d="M162 116h16v18h-16zM222 116h16v18h-16z" fill="#efc46c"/><path d="M40 172h320" stroke="#455a39" stroke-width="3" stroke-linecap="round"/><use href="#plant" x="120" y="172"/><use href="#plant" transform="translate(320 172) scale(1.4)"/><g fill="#3a2b21" color="#3a2b21"><use href="#cat" transform="translate(278 171) scale(.8)"/></g></svg><div><h3><label for="v_casa">Casa</label></h3><textarea id="v_casa" data-k="v_casa" rows="3" maxlength="400" placeholder="Como é o lugar onde quero viver?"></textarea></div></article>
+<article class=big><svg viewBox="0 0 400 200" aria-hidden="true"><g filter="url(#w)"><circle cx="140" cy="100" r="80" fill="url(#go)"/><circle cx="275" cy="115" r="72" fill="url(#gt)" opacity=".85"/></g><rect x="122" y="66" width="156" height="98" rx="8" fill="#3a2b21"/><rect x="130" y="74" width="140" height="82" rx="3" fill="#fffaf0"/><path d="M100 164h200l12 12H88z" fill="#6a4a34"/><path d="M144 140h18v-14h-18zM172 140h18v-26h-18zM200 140h18v-38h-18z" fill="#b5532f"/><path d="M232 92l22 13-22 13z" fill="#6b8a5a"/><path d="M340 176v-60M340 116c-6-8 8-12 0-24s8-14 2-24" fill="none" stroke="#6a5747" stroke-width="3" stroke-linecap="round"/><path d="M322 176h36" stroke="#93401f" stroke-width="8" stroke-linecap="round"/></svg><div><h3><label for="v_trab">Trabalho e renda</label></h3><textarea id="v_trab" data-k="v_trab" rows="3" maxlength="400" placeholder="Que trabalho e que renda eu quero?"></textarea></div></article>
+<article><svg viewBox="0 0 320 180" aria-hidden="true"><g filter="url(#w)"><circle cx="160" cy="92" r="76" fill="url(#gt)" opacity=".8"/></g><rect x="122" y="28" width="76" height="132" rx="12" fill="#3a2b21"/><rect x="128" y="38" width="64" height="112" rx="5" fill="#f5dfb0"/><circle cx="160" cy="78" r="15" fill="#93401f"/><path d="M134 128c2-26 50-26 52 0z" fill="#6b8a5a"/><path d="M138 140h44" stroke="#3a2b21" stroke-width="3"/></svg><div><h3><label for="v_cont">Conteúdo</label></h3><textarea id="v_cont" data-k="v_cont" rows="3" maxlength="400" placeholder="O que quero mostrar ao mundo?"></textarea></div></article>
+<article><svg viewBox="0 0 320 180" aria-hidden="true"><g filter="url(#w)"><circle cx="165" cy="85" r="74" fill="url(#go)"/></g><path d="M82 128c0-20 14-24 34-26l20-24c4-5 8-6 14-6h38c8 0 12 3 17 9l16 20c20 2 28 8 28 27z" fill="#6b8a5a"/><path d="M132 100l16-19h18v19zM174 81h14c5 0 8 2 11 6l10 13h-35z" fill="#fffaf0"/><circle cx="122" cy="130" r="16" fill="#3a2b21"/><circle cx="214" cy="130" r="16" fill="#3a2b21"/><circle cx="122" cy="130" r="6" fill="#efc46c"/><circle cx="214" cy="130" r="6" fill="#efc46c"/><path d="M50 147h225" stroke="#6a4a34" stroke-width="3" stroke-linecap="round"/></svg><div><h3><label for="v_din">Dinheiro e poupança</label></h3><textarea id="v_din" data-k="v_din" rows="3" maxlength="400" placeholder="Para que quero guardar?"></textarea></div></article>
+<article><svg viewBox="0 0 320 180" aria-hidden="true"><g filter="url(#w)"><circle cx="160" cy="88" r="76" fill="url(#gs)"/></g><circle cx="196" cy="82" r="14" fill="#93401f"/><path d="M92 112l52-10 36-24" fill="none" stroke="#93401f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 100l-10-40 34-12" fill="none" stroke="#93401f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 122q18-12 36 0t36 0 36 0 36 0 36 0 36 0M66 142q18-12 36 0t36 0 36 0 36 0 36 0" fill="none" stroke="#fffaf0" stroke-width="6" stroke-linecap="round"/></svg><div><h3><label for="v_sau">Saúde e descanso</label></h3><textarea id="v_sau" data-k="v_sau" rows="3" maxlength="400" placeholder="Do que meu corpo precisa?"></textarea></div></article>
+<article class=big><svg viewBox="0 0 400 200" aria-hidden="true"><g filter="url(#w)"><circle cx="290" cy="70" r="52" fill="url(#go)"/><ellipse cx="140" cy="130" rx="120" ry="66" fill="url(#gt)" opacity=".65"/></g><path d="M20 176c60-60 110-62 160-22 50-46 120-50 200 22z" fill="#f3dfb6"/><path d="M180 154c50-46 120-50 200 22H210z" fill="#e3c48a"/><path d="M96 176c20-18 90-18 124 0zM250 176c14-12 60-12 84 0z" fill="#7fb0aa"/><path d="M96 60l70-16-22 34-16-8z" fill="#fffaf0" stroke="#6a4a34" stroke-width="2" stroke-linejoin="round"/></svg><div><h3><label for="v_via">Viagens e natureza</label></h3><textarea id="v_via" data-k="v_via" rows="3" maxlength="400" placeholder="Que lugares quero sentir?"></textarea></div></article>
+<article class=big><svg viewBox="0 0 400 200" aria-hidden="true"><g filter="url(#w)"><circle cx="135" cy="100" r="74" fill="url(#gs)"/><circle cx="215" cy="85" r="66" fill="url(#go)" opacity=".85"/><circle cx="275" cy="128" r="52" fill="url(#gt)"/></g><path d="M108 168c30-12 60-12 90 2 30-14 60-14 90-2V92c-30-10-60-10-90 4-30-14-60-14-90-4z" fill="#fffaf0" stroke="#6a4a34" stroke-width="2.5"/><path d="M198 96v74M126 112q28-8 56 2M126 128q28-8 56 2M126 144q18-6 34-2" fill="none" stroke="#6a4a34" stroke-width="2"/><path d="M306 40l-58 92" stroke="#6a4a34" stroke-width="7" stroke-linecap="round"/><path d="M252 122c-14 4-16 18-24 24 14 2 28-4 34-17z" fill="#b5532f"/></svg><div><h3><label for="v_cri">Criatividade e diário</label></h3><textarea id="v_cri" data-k="v_cri" rows="3" maxlength="400" placeholder="O que quero criar com as mãos?"></textarea></div></article></div></div></section>
+
+<style>
+#vez{background:#9c4526;color:#fff6e8;border-radius:22px;padding:26px}#vez h3{font-size:clamp(32px,6vw,44px);overflow-wrap:anywhere}#vez p{margin-top:8px}#vez .li{border-color:#c98a6d}#vez button{border-color:#e6b99f;margin-top:16px}#vez :focus-visible{outline-color:#fff6e8}
+.cta{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#ecd9ae;border-radius:22px;padding:26px;margin-top:18px}@media(max-width:640px){.cta{grid-template-columns:minmax(0,1fr)}}.cta p{margin-top:8px;max-width:58ch}.cta a{display:inline-block;background:var(--ink);color:#fff6e8;border-radius:24px;padding:13px 22px;text-decoration:none;text-align:center;font-weight:500}
+.ide{flex-wrap:wrap;padding:8px 0}.ide span{flex:1 1 180px;overflow-wrap:anywhere}
+</style>
+<section id="ideias" role="tabpanel" aria-labelledby="t-ideias" class="band" hidden><div class="in"><h2>Uma ideia de cada vez</h2><p class="lead">Guarde todas na gaveta, sem culpa. Só uma fica em cima da mesa.</p>
+<div id="vez"></div>
+<div class="box wide"><h3>Gaveta de ideias</h3><div id="gaveta"></div><form class="add" id="iform"><input id="inova" maxlength="140" placeholder="Uma ideia que está rodando na cabeça" aria-label="Nova ideia" autocomplete="off"><button class="main">Guardar</button></form></div>
+<div class="cta"><div><h3>Quer companhia para tirar essa ideia da cabeça?</h3><p>O Saindo do Loop é o meu guia pago, passo a passo, para transformar uma ideia em ebook e colocar à venda na Kiwify com ajuda da IA. O painel continua gratuito, com ou sem ele.</p></div><a href="/?utm_source=painel&utm_medium=app&utm_campaign=painel2027">Conhecer o Saindo do Loop</a></div></div></section>
+
+<style>
+.wk{display:grid;grid-template-columns:78px repeat(7,1fr);gap:4px 6px;align-items:end}.wk .n{align-self:center;font-weight:500}.wk .n small{display:block;font-weight:400;color:var(--soft)}
+.bar{height:92px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:14px;border-bottom:1px solid #bda98b}.bar i{width:min(24px,80%);border-radius:4px 4px 0 0;margin-top:3px}
+.wk .d{text-align:center;font-size:14px;color:var(--soft)}.wk .hj{color:var(--deep);font-weight:600}
+.wide{margin-top:18px}.hab{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:4px 10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:5px}.dots i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--sage)}.dots .y{background:var(--sage)}
+.add{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:14px}
+</style>
+<section id="habitos" role="tabpanel" aria-labelledby="t-habitos" class="band" hidden><div class="in"><h2>Esta semana</h2><p class="lead" id="wmsg"></p>
+<div class="box"><div class="wk" id="wk"></div></div>
+<div class="box wide"><h3>Meus hábitos</h3><p class="soft">Os pontos vão de segunda a domingo. A frequência é um convite, não uma cobrança.</p><div id="hlist"></div>
+<form class="add" id="hform"><input id="hnovo" maxlength="80" placeholder="Novo hábito" aria-label="Novo hábito" autocomplete="off"><button class="main">Adicionar</button></form></div></div></section>
+
+<style>
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}@media(max-width:760px){.areas{grid-template-columns:minmax(0,1fr)}}
+.areas .li.ok label span{text-decoration:line-through;color:var(--soft)}
+.mon{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:18px}.mon .bar{height:150px;position:relative;font-size:13px}.mon span{text-align:center;font-size:13px;color:var(--soft)}
+.duo{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-top:14px;align-items:end}@media(max-width:480px){.duo{grid-template-columns:1fr 1fr}.duo button{grid-column:span 2}}
+.pote{padding:14px 0;border-bottom:1px solid var(--line)}.pote:last-child{border:0}.pote .f{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.pote label{font-size:14px;color:var(--soft)}
+.pr{height:10px;border-radius:5px;background:#eadbc1;margin-top:10px;overflow:hidden}.pr i{display:block;height:100%;background:var(--sage)}
+</style>
+<section id="metas" role="tabpanel" aria-labelledby="t-metas" class="band" hidden><div class="in"><h2>Metas</h2><p class="lead">Passos pequenos, que cabem em uma semana. Risque, apague e acrescente os seus.</p>
+<div class="areas" id="areas"></div></div></section>
+
+<style>
+.rad{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}@media(max-width:820px){.rad{grid-template-columns:minmax(0,1fr)}}
+.leg{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}.leg i{display:inline-block;width:24px;border-top:3px solid var(--terra);vertical-align:middle;margin-right:7px}.leg .b{border-top:3px dashed #3b5530}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:4px 6px 4px 0;font-weight:500}td select{width:72px;padding:6px}th{font-size:14px;color:var(--soft)}
+.feel{display:flex;flex-wrap:wrap;gap:0 4px;justify-content:center}.feel div{position:relative;width:170px;height:158px;display:grid;place-items:center;text-align:center;margin:-4px}.feel svg{position:absolute;inset:0;width:100%;height:100%}.feel span{position:relative;font:400 20px/1.15 var(--serif);max-width:128px}
+@media(max-width:560px){.feel div{width:46%;height:160px}}
+.ano{margin:0;padding:0;list-style:none}.ano li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.ano b{font:400 22px/1.2 var(--serif);color:var(--deep)}
+#toast{position:fixed;left:16px;right:16px;bottom:16px;max-width:420px;margin:auto;background:var(--ink);color:#fff9ee;border-radius:16px;padding:8px 8px 8px 18px;display:flex;align-items:center;justify-content:space-between;z-index:9}#toast[hidden]{display:none}#toast button{border-color:#a08c78}
+</style>
+<section id="ano" role="tabpanel" aria-labelledby="t-ano" class="band" hidden><div class="in"><h2>Minhas metas de 2027</h2><p class="lead" id="conta"></p>
+<div class="rad"><div class="box"><svg id="radar" viewBox="0 0 380 340" width="100%" role="img" aria-label="Radar das sete áreas, hoje e no fim de 2027"></svg><div class="leg"><span><i></i>Hoje</span><span><i class="b"></i>Onde quero chegar</span></div></div>
+<div class="box"><h3>De 0 a 10, como está cada área?</h3><p class="soft"><small>As notas começam em 5 e 8 só como exemplo. Mude para o que você sente.</small></p><table><thead><tr><th>Área</th><th>Hoje</th><th>2027</th></tr></thead><tbody id="notas"></tbody></table></div></div>
+<div class="wide"><h3 style="font-size:32px;margin:34px 0 14px;text-align:center">Como quero me sentir</h3><div class="chips" id="feel" style="justify-content:center"></div></div>
+<div class="box wide"><h3>O ano, em quatro intenções</h3><ul class="ano"><li><label for="q1"><b>Jan a mar</b></label><input id="q1" data-k="q1" maxlength="200" placeholder="Começar por onde?" autocomplete="off"></li><li><label for="q2"><b>Abr a jun</b></label><input id="q2" data-k="q2" maxlength="200" placeholder="O que quero ver crescer?" autocomplete="off"></li><li><label for="q3"><b>Jul a set</b></label><input id="q3" data-k="q3" maxlength="200" placeholder="O que quero cuidar?" autocomplete="off"></li><li><label for="q4"><b>Out a dez</b></label><input id="q4" data-k="q4" maxlength="200" placeholder="Como quero terminar o ano?" autocomplete="off"></li></ul></div></div></section>
+<style>footer{background:#3a2b21;color:#f7ead5}footer .in{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}footer h3{margin-bottom:8px}footer button{border-color:#a68b72}footer .row{justify-content:flex-start;margin-top:14px}footer a{color:#f3cf8d}</style>
+<footer class="band"><div class="in"><div><h3>Suas anotações são suas</h3><p>Elas ficam guardadas só neste aparelho e não são enviadas a ninguém. Se limpar os dados do navegador, elas somem, então baixe uma cópia de vez em quando.</p><div class="row"><button id="exp">Baixar cópia</button><button id="impb">Abrir cópia</button><button id="del">Apagar tudo</button></div><input id="imp" type="file" accept=".json,application/json" hidden></div>
+<div><h3>Abrir como aplicativo</h3><p><b>iPhone:</b> no Safari, toque em Compartilhar e em Adicionar à Tela de Início. Faça isso antes de começar a preencher, porque o aplicativo guarda as anotações separado do Safari.</p><p style="margin-top:8px"><b>Android:</b> no Chrome, abra o menu e toque em Adicionar à tela inicial.</p><p style="margin-top:14px">Feito por Valen, do <a href="/">Saindo do Loop</a>.</p></div></div></footer>
+
+<div id="toast" role="status" hidden><span></span><button>Desfazer</button></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse=k=>{const[a,b,c]=k.split('-');return new Date(+a,b-1,+c)},plus=(k,n)=>{const d=parse(k);d.setDate(d.getDate()+n);return key(d)};
+const num=v=>typeof v==='number'&&isFinite(v)?v:null,br=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:1});
+const toNum=s=>{s=String(s).replace(/[^\d.,]/g,'');if(!s)return null;s=s.replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.');const n=parseFloat(s);return isFinite(n)?n:null};
+let today=key(new Date()),sel=today;
+
+/* dados: tudo neste aparelho */
+const LS='painel2027',P='plan';let S=ls.get(LS)||{};
+const view=p=>S[p]||{},day=k=>view('d'+k),plan=()=>view(P);
+function put(p,o){S[p]={...view(p),...o};let ok=true;try{localStorage.setItem(LS,JSON.stringify(S))}catch{ok=false}$('save').textContent=ok?'Guardado neste aparelho.':'Este navegador não deixou guardar. Tente fora do modo privado.'}
+const setDay=o=>{put('d'+sel,o);all()},setPlan=o=>{put(P,o);all()};
+let undo;function drop(o,msg){const old=plan(),b={};for(const k in o)b[k]=old[k]??null;setPlan(o);const t=$('toast');t.firstChild.textContent=msg;t.hidden=false;t.lastChild.onclick=()=>{setPlan(b);t.hidden=true};clearTimeout(undo);undo=setTimeout(()=>t.hidden=true,7000)}
+
+/* conteúdo */
+const H0={corpo:['Mexer o corpo',3],ideia:['25 minutos para a minha ideia',3],fora:['Um tempo lá fora',4],linha:['Uma linha no diário',7]};
+const habits=()=>{const p=plan(),o=[];for(const i in H0)if(p['hab_'+i]!==false)o.push({i,n:H0[i][0],g:H0[i][1]});for(const k of Object.keys(p).sort())if(k.startsWith('hab_u')&&p[k]&&typeof p[k]==='string')o.push({i:k.slice(4),n:p[k],g:0});return o};
+const FEEL=['Feliz','Tranquila','Animada','Confiante','Criativa','Presente'];
+const A=[['trab','Trabalho e renda','Trabalho',5,8,['Escrever a minha oferta em uma frase','Anotar quanto entrou este mês']],
+['cont','Conteúdo','Conteúdo',5,8,['Deixar a bio clara','Publicar uma coisa simples']],
+['din','Dinheiro e poupança','Dinheiro',5,8,['Escolher um sonho para guardar','Definir um valor por mês']],
+['casa','Casa','Casa',5,8,['Arrumar um cantinho que me faz bem']],
+['sau','Saúde e descanso','Saúde',5,8,['Marcar aquela consulta adiada','Dormir sem o celular por perto']],
+['via','Viagens e natureza','Viagens',5,8,['Escolher um lugar perto para conhecer']],
+['cri','Criatividade e diário','Criatividade',5,8,['Separar uma hora por semana para criar']]];
+const E=['Contei em uma frase o que é','Escolhi para quem é','Fiz uma primeira versão, mesmo simples','Mostrei para alguém','Coloquei no mundo'];
+const Q=['Tranquila','Confiante','Livre','Criativa','Presente','Corajosa','Leve','Organizada','Amada','Próspera','Descansada','Feliz'];
+
+/* montagem fixa */
+for(const id of['energia','ritmo']){$(id).innerHTML=[1,2,3,4,5].map(n=>`<button data-n="${n}">${n}</button>`).join('');$(id).onclick=e=>{const n=+e.target.dataset.n;if(n)setDay({[id]:day(sel)[id]===n?null:n})}}
+$('sinto').innerHTML=FEEL.concat('Cansada','Inquieta').map(f=>`<button>${f}</button>`).join('');
+$('sinto').onclick=e=>{if(e.target.tagName!=='BUTTON')return;const f=e.target.textContent,a=[].concat(day(sel).sinto||[]);setDay({sinto:a.includes(f)?a.filter(x=>x!==f):[...a,f]})};
+const sleep=n=>setDay({sono:Math.min(14,Math.max(0,(num(day(sel).sono)??7.5+(n>0?-.5:.5))+n))});$('smenos').onclick=()=>sleep(-.5);$('smais').onclick=()=>sleep(.5);
+for(const id of['linha','foco'])$(id).oninput=e=>put('d'+sel,{[id]:e.target.value});
+$('prev').onclick=()=>{if(sel>plus(today,-30)){sel=plus(sel,-1);all(1)}};$('next').onclick=()=>{if(sel<today){sel=plus(sel,1);all(1)}};
+$('notas').innerHTML=A.map(a=>`<tr><td>${a[2]}</td>${['h','m'].map(t=>`<td><select id="n${t}_${a[0]}" aria-label="${a[2]}, ${t==='h'?'hoje':'2027'}">${[...Array(11).keys()].map(n=>`<option>${n}</option>`).join('')}</select></td>`).join('')}</tr>`).join('');
+$('notas').onchange=e=>setPlan({[e.target.id]:+e.target.value});
+$('feel').innerHTML=Q.map(f=>`<button>${f}</button>`).join('');
+$('feel').onclick=e=>{if(e.target.tagName!=='BUTTON')return;const f=e.target.textContent,a=[].concat(plan().feel||[]);setPlan({feel:a.includes(f)?a.filter(x=>x!==f):[...a,f]})};
+document.addEventListener('input',e=>{const k=e.target.dataset?.k;if(k)put(P,{[k]:e.target.value})});
+$('nform').onsubmit=e=>{e.preventDefault();setPlan({nome:$('nome').value.trim()||' '});navigator.storage?.persist?.();$('dia').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('iform').onsubmit=e=>{e.preventDefault();const v=$('inova').value.trim();if(v){const k='i_'+Date.now();setPlan({[k]:v,...(plan().vez?{}:{vez:k})});$('inova').value=''}};
+$('gaveta').onclick=e=>{const{v,r}=e.target.dataset;if(v)setPlan({vez:v});if(r)drop({[r]:null},'Ideia removida')};
+$('vez').onchange=e=>{const k=e.target.dataset.e;if(k)setPlan({[k]:e.target.checked})};
+$('vez').onclick=e=>{if(e.target.dataset.volta)setPlan({vez:null})};
+$('exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({painel2027:1,dados:S})],{type:'application/json'}));a.download='meu-painel-2027.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000)};
+$('impb').onclick=()=>$('imp').click();
+$('imp').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let o;try{o=JSON.parse(await f.text())}catch{}const d=o?.dados;if(o?.painel2027!==1||!d||typeof d!=='object'||Object.values(d).some(x=>!x||typeof x!=='object'||Array.isArray(x)))return alert('Esse arquivo não parece ser uma cópia do painel.');if(confirm('Substituir as anotações deste aparelho pelas da cópia?')){S=d;put(P,{});all(1)}};
+$('del').onclick=()=>{if(confirm('Apagar todas as anotações deste aparelho? Isso não pode ser desfeito.')){S={};try{localStorage.removeItem(LS);localStorage.removeItem('painel2027t')}catch{}location.reload()}};
+$('hform').onsubmit=e=>{e.preventDefault();const v=$('hnovo').value.trim();if(v){setPlan({['hab_u'+Date.now()]:v});$('hnovo').value=''}};
+$('hoje').onchange=e=>setDay({['h_'+e.target.dataset.i]:e.target.checked});
+$('hlist').onclick=e=>{const i=e.target.dataset.i;if(i)drop({['hab_'+i]:false},'Hábito removido')};
+$('areas').innerHTML=A.map(a=>`<div class="box"><h3>${a[1]}</h3><div id="l_${a[0]}"></div><form class="add" data-a="${a[0]}"><input id="novo_${a[0]}" maxlength="140" placeholder="Novo passo" aria-label="Novo passo em ${a[1]}" autocomplete="off"><button>Adicionar</button></form></div>`).join('');
+$('areas').onsubmit=e=>{e.preventDefault();const a=e.target.dataset.a,i=$('novo_'+a),v=i.value.trim();if(v){setPlan({[`c_${a}_${Date.now()}`]:v});i.value=''}};
+$('areas').onchange=e=>{if(e.target.dataset.s)setPlan({['s_'+e.target.dataset.s]:e.target.checked})};
+$('areas').onclick=e=>{const x=e.target.dataset.x;if(x)drop({[x]:x.startsWith('c_')?false:true},'Passo removido')};
+
+/* desenho */
+const val=(id,v)=>{const e=$(id);if(document.activeElement!==e&&e.value!==v)e.value=v};
+let cache={};const html=(id,h)=>{if(cache[id]===h)return;cache[id]=h;const f=document.activeElement?.id;$(id).innerHTML=h;if(f&&!document.activeElement?.id)$(f)?.focus()};
+function all(force){
+ const n=new Date(),h=n.getHours(),d=day(sel),p=plan(),hb=habits();
+ $('oi').textContent=(h<5||h>=18?'Boa noite':h<12?'Bom dia':'Boa tarde')+(typeof p.nome==='string'&&p.nome.trim()?', '+p.nome.trim():'');$('ola').hidden=!!p.nome;
+ for(const e of document.querySelectorAll('[data-k]'))val(e.id,typeof p[e.dataset.k]==='string'?p[e.dataset.k]:'');
+ for(const b of $('feel').children){const on=[].concat(p.feel||[]).includes(b.textContent);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+ ideas(p);
+ $('data').textContent=n.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ $('qual').textContent=sel===today?'Hoje':sel===plus(today,-1)?'Ontem':parse(sel).toLocaleDateString('pt-BR',{day:'numeric',month:'long'});
+ $('next').style.visibility=sel===today?'hidden':'';
+ $('sono').textContent=num(d.sono)===null?'–':br(d.sono)+' h';
+ for(const id of['energia','ritmo'])for(const b of $(id).children){const on=d[id]===+b.dataset.n;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+ for(const b of $('sinto').children){const on=[].concat(d.sinto||[]).includes(b.textContent);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+ for(const id of['linha','foco']){if(force)$(id).blur();val(id,d[id]||'')}
+ const s=num(d.sess)||0;$('sess').textContent=s?s+(s>1?' focos feitos':' foco feito')+(sel===today?' hoje':' neste dia'):'';
+ html('hoje',hb.map(x=>`<div class="li"><label><input type="checkbox" id="hj_${esc(x.i)}" data-i="${esc(x.i)}" ${d['h_'+x.i]===true?'checked':''}><span>${esc(x.n)}</span></label></div>`).join(''));
+ /* semana */
+ const mon=plus(sel,-((parse(sel).getDay()+6)%7)),W=[...Array(7).keys()].map(i=>plus(mon,i)),V=W.map(day);
+ const R=[['sono','Sono','horas',10,'#6b8a5a'],['energia','Energia','de 1 a 5',5,'#d3a043'],['ritmo','Ritmo','de 1 a 5',5,'#b5532f']];
+ html('wk',R.map(([k,nm,u,mx,c])=>`<div class="n">${nm}<small>${u}</small></div>`+V.map(v=>{const x=num(v[k]);return`<div class="bar">${x===null?'':br(x)+`<i style="height:${Math.min(66,x/mx*66)}px;background:${c}"></i>`}</div>`}).join('')).join('')+'<span></span>'+W.map((w,i)=>`<div class="d ${w===today?'hj':''}">${['seg','ter','qua','qui','sex','sáb','dom'][i]}</div>`).join(''));
+ const sl=V.map(v=>num(v.sono)).filter(x=>x!==null);$('wmsg').textContent=sl.length?`Média de sono: ${br(sl.reduce((a,b)=>a+b)/sl.length)} h, em ${sl.length} ${sl.length>1?'noites anotadas':'noite anotada'}.`:'Faça o primeiro check-in e a semana começa a aparecer aqui.';
+ html('hlist',hb.map(x=>`<div class="hab"><div>${esc(x.n)}${x.g?`<br><small class="soft">${x.g===7?'todos os dias':x.g+' vez'+(x.g>1?'es':'')+' por semana'}</small>`:''}</div><div class="dots" role="img" aria-label="${V.filter(v=>v['h_'+x.i]===true).length} de 7 dias">${V.map(v=>`<i class="${v['h_'+x.i]===true?'y':''}"></i>`).join('')}</div><button class="x" data-i="${esc(x.i)}" aria-label="Remover ${esc(x.n)}">×</button></div>`).join(''));
+ for(const a of A){const st=a[5].map((t,i)=>[a[0]+i,t,'x_'+a[0]+i]).filter(x=>p[x[2]]!==true);for(const k of Object.keys(p).sort())if(k.startsWith('c_'+a[0]+'_')&&typeof p[k]==='string')st.push([k,p[k],k]);
+  html('l_'+a[0],st.map(([i,t,x])=>{const ok=p['s_'+i]===true;return`<div class="li ${ok?'ok':''}"><label><input type="checkbox" id="st_${esc(i)}" data-s="${esc(i)}" ${ok?'checked':''}><span>${esc(t)}</span></label><button class="x" data-x="${esc(x)}" aria-label="Remover passo">×</button></div>`}).join(''));
+  $('nh_'+a[0]).value=num(p['nh_'+a[0]])??a[3];$('nm_'+a[0]).value=num(p['nm_'+a[0]])??a[4]}
+ radar();
+ const left=Math.round((new Date(2027,0,1)-parse(today))/864e5);$('conta').textContent=left>0?(left===1?'Falta 1 dia':`Faltam ${left} dias`)+' para 2027 começar.':n.getFullYear()===2027?`Hoje é o dia ${1-left} de 365.`:'O ano que você viveu.';
+}
+function ideas(p){const L=Object.keys(p).filter(k=>/^i_\d+$/.test(k)&&typeof p[k]==='string').sort(),v=L.includes(p.vez)?p.vez:null,feito=k=>E.every((_,n)=>p[`e_${k}_${n}`]===true);
+ html('vez',v?`<p style="margin:0 0 4px">${feito(v)?'Saiu do loop':'Em cima da mesa'}</p><h3>${esc(p[v])}</h3><div style="margin-top:14px">${E.map((t,n)=>{const k=`e_${v}_${n}`;return`<div class="li"><label><input type="checkbox" id="${k}" data-e="${k}" ${p[k]===true?'checked':''}><span>${t}</span></label></div>`}).join('')}</div><button data-volta="1">${feito(v)?'Escolher a próxima':'Voltar para a gaveta'}</button>`:'<h3>A mesa está livre</h3><p>Guarde uma ideia abaixo ou escolha uma da gaveta para começar.</p>');
+ const r=L.filter(k=>k!==v);html('gaveta',r.length?r.map(k=>`<div class="li ide"><span>${esc(p[k])}${feito(k)?' <small class="soft">no mundo</small>':''}</span><button data-v="${k}">É a vez desta</button><button class="x" data-r="${k}" aria-label="Remover ideia">×</button></div>`).join(''):'<p class="soft">Nenhuma ideia esperando por aqui.</p>')}
+function radar(){const c=[190,166],R=112,pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/7;return[c[0]+Math.cos(a)*R*v/10,c[1]+Math.sin(a)*R*v/10]},poly=f=>A.map((a,i)=>pt(i,f(a)).map(x=>x.toFixed(1)).join()).join(' ');
+ const hj=a=>+$('nh_'+a[0]).value,mt=a=>+$('nm_'+a[0]).value;
+ html('radar',`<circle cx="190" cy="166" r="120" fill="url(#go)" opacity=".22" filter="url(#w)"/>`+[2.5,5,7.5,10].map(v=>`<polygon points="${poly(()=>v)}" fill="none" stroke="#d3bf9f"/>`).join('')+A.map((a,i)=>{const e=pt(i,10),l=pt(i,11.2);return`<line x1="190" y1="166" x2="${e[0]}" y2="${e[1]}" stroke="#d3bf9f"/><text x="${l[0]}" y="${l[1]+5}" font-size="14" fill="#3a2b21" text-anchor="${Math.abs(l[0]-190)<9?'middle':l[0]>190?(i===3?'middle':'start'):(i===4?'middle':'end')}">${a[2]}</text>`}).join('')
+ +`<polygon points="${poly(mt)}" fill="#3b5530" fill-opacity=".10" stroke="#3b5530" stroke-width="2" stroke-dasharray="6 4"/><polygon points="${poly(hj)}" fill="#b5532f" fill-opacity=".22" stroke="#b5532f" stroke-width="2"/>`+A.map((a,i)=>{const q=pt(i,hj(a));return`<circle cx="${q[0]}" cy="${q[1]}" r="5" fill="#b5532f" stroke="#fdf8ee" stroke-width="2"><title>${a[2]}: hoje ${hj(a)}, 2027 ${mt(a)}</title></circle>`}).join(''))}
+
+/* foco */
+const FULL=1500;let t=ls.get('painel2027t')||{left:FULL,end:0},ac;
+const rest=()=>t.end?Math.max(0,Math.ceil((t.end-Date.now())/1000)):t.left;
+function tick(){let r=rest();if(t.end&&r<=0){const k=key(new Date(t.end));put('d'+k,{sess:(num(day(k).sess)||0)+1});t={left:FULL,end:0};ls.set('painel2027t',t);r=FULL;bell();all()}
+ $('rel').textContent=String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');$('arco').setAttribute('stroke-dasharray',`${(1-r/FULL)*100} 100`);$('play').textContent=t.end?'Pausar':r<FULL?'Continuar':'Começar'}
+function bell(){if(!ac)return;try{for(const[f,s]of[[528,0],[660,.35]]){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.connect(g).connect(ac.destination);const a=ac.currentTime+s;g.gain.setValueAtTime(.18,a);g.gain.exponentialRampToValueAtTime(.001,a+1.6);o.start(a);o.stop(a+1.7)}}catch{}}
+$('play').onclick=()=>{try{ac??=new AudioContext();ac.resume()}catch{}t=t.end?{left:rest(),end:0}:{left:t.left,end:Date.now()+t.left*1000};ls.set('painel2027t',t);tick()};
+$('zero').onclick=()=>{t={left:FULL,end:0};ls.set('painel2027t',t);tick()};
+const roll=()=>{const k=key(new Date());if(k!==today){if(sel===today)sel=k;today=k;all(1)}};
+setInterval(()=>{tick();roll()},1000);
+
+/* abas */
+const tabs=['visao','ideias','habitos','metas','ano'];
+const show=(id,go)=>{if(!tabs.includes(id))id='visao';for(const x of tabs){$(x).hidden=x!==id;const b=$('t-'+x);b.classList.toggle('on',x===id);b.setAttribute('aria-selected',x===id);b.tabIndex=x===id?0:-1}if(go){try{history.replaceState(null,'','#'+id)}catch{}const nv=document.querySelector('nav');if(nv.getBoundingClientRect().top<=1)scrollTo(0,$(id).offsetTop-nv.offsetHeight)}};
+for(const x of tabs)$('t-'+x).onclick=()=>show(x,1);
+document.querySelector('nav').onkeydown=e=>{const s=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(s){const n=tabs[(tabs.findIndex(x=>!$(x).hidden)+s+5)%5];show(n,1);$('t-'+n).focus()}};
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+show(location.hash.slice(1));all();tick();
+
+if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script></body></html>
