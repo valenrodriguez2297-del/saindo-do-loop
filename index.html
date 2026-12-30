@@ -486,5 +486,21 @@ fbq('track','ViewContent',{content_name:'Saindo do Loop',content_type:'product',
   <a class="cta" href="https://pay.kiwify.com.br/92jvX9u" data-checkout="kiwify">Quero tirar uma ideia da cabeça — R$ 27</a>
 </div>
 
+<!-- Passa as UTMs do anúncio para o checkout da Kiwify -->
+<script>
+(function(){
+  try{
+    var utms=[];
+    new URLSearchParams(location.search).forEach(function(v,k){ if(/^utm_(source|medium|campaign|content|term)$/.test(k)&&v) utms.push([k,v]); });
+    if(!utms.length) return;
+    document.querySelectorAll('a[data-checkout="kiwify"]').forEach(function(a){
+      var u=new URL(a.href);
+      utms.forEach(function(p){ u.searchParams.set(p[0],p[1]); });
+      a.href=u.toString();
+    });
+  }catch(e){}
+})();
+</script>
+
 </body>
 </html>
